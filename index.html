@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Installer Wizard</title>
+    <link href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="themes/midnight.css" id="theme-link" data-theme="midnight">
+</head>
+<body>
+    <div class="wizard-container" id="wizard-container">
+        <div class="slides-wrapper">
+            <div class="slide active" id="slide-1">
+                <div class="greeting-grid">
+                    <div class="col-1">
+                        <label class="lang-header-label">Select Language:</label>
+                        <div class="lang-search-box">
+                            <input type="text" id="lang-input-1" placeholder="Search...">
+                        </div>
+                        <div class="lang-list-container">
+                            <ul class="lang-list" id="lang-list-1"></ul>
+                        </div>
+                    </div>
+                    <div class="col-2">
+                        <h1 class="distro-title">LinuxOS</h1>
+                        <h2 class="distro-subtitle">Version 24.04 LTS</h2>
+                        <div class="separator"></div>
+                        <p class="distro-desc">
+                            Experience next generation of open-source computing.
+                            Built for developers, creators, and power users who demand speed and security.
+                            Install seamlessly alongside your current OS.
+                        </p>
+                        <div class="separator"></div>
+                        <div class="sponsors-section">
+                            <p class="sponsors-label">Sponsors</p>
+                            <div class="sponsors-row">
+                                <img src="https://picsum.photos/seed/tech1/160/80" alt="Sponsor 1" class="sponsor-logo">
+                                <img src="https://picsum.photos/seed/tech2/160/80" alt="Sponsor 2" class="sponsor-logo">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <img src="https://picsum.photos/seed/linuxlogo/800/800" alt="OS Logo" class="big-logo pop-right">
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide" id="slide-2">
+                <div class="input-grid">
+                    <div class="slide-2-col-1">
+                        <div class="device-grid-container">
+                            <div class="device-label">Input Devices</div>
+                            <div class="device-grid">
+                                <div class="device-btn active" title="Keyboard"><i class="mdi mdi-keyboard"></i></div>
+                                <div class="device-btn active" title="Mouse"><i class="mdi mdi-mouse"></i></div>
+                                <div class="device-btn" title="Touchpad"><i class="mdi mdi-tablet"></i></div>
+                                <div class="device-btn" title="Switch Access"><i class="mdi mdi-switch"></i></div>
+                                <div class="device-btn" title="On-Screen Keyboard"><i class="mdi mdi-keyboard-variant"></i></div>
+                                <div class="device-btn" title="Text-to-Speech"><i class="mdi mdi-google-assistant"></i></div>
+                                <div class="device-btn" title="High Contrast"><i class="mdi mdi-contrast-circle"></i></div>
+                                <div class="device-btn" title="Screen Magnifier"><i class="mdi mdi-magnify"></i></div>
+                                <div class="device-btn" title="Screen Reader"><i class="mdi mdi-eye-outline"></i></div>
+                                <div class="device-btn" title="Color Blindness"><i class="mdi mdi-palette-swatch"></i></div>
+                            </div>
+                        </div>
+                        <div class="keyboard-panel">
+                            <div class="device-label">Keyboard Test</div>
+                            <div class="kb-grid">
+                                <div class="kb-row">
+                                    <div class="key" data-code="KeyQ">Q</div>
+                                    <div class="key" data-code="KeyW">W</div>
+                                    <div class="key" data-code="KeyE">E</div>
+                                    <div class="key" data-code="KeyR">R</div>
+                                    <div class="key" data-code="KeyT">T</div>
+                                    <div class="key" data-code="KeyY">Y</div>
+                                    <div class="key" data-code="KeyU">U</div>
+                                    <div class="key" data-code="KeyI">I</div>
+                                    <div class="key" data-code="KeyO">O</div>
+                                    <div class="key" data-code="KeyP">P</div>
+                                </div>
+                                <div class="kb-row">
+                                    <div class="key" data-code="KeyA">A</div>
+                                    <div class="key" data-code="KeyS">S</div>
+                                    <div class="key" data-code="KeyD">D</div>
+                                    <div class="key" data-code="KeyF">F</div>
+                                    <div class="key" data-code="KeyG">G</div>
+                                    <div class="key" data-code="KeyH">H</div>
+                                    <div class="key" data-code="KeyJ">J</div>
+                                    <div class="key" data-code="KeyK">K</div>
+                                    <div class="key" data-code="KeyL">L</div>
+                                </div>
+                                <div class="kb-row">
+                                    <div class="key wide-2" data-code="ShiftLeft">Shift</div>
+                                    <div class="key" data-code="KeyZ">Z</div>
+                                    <div class="key" data-code="KeyX">X</div>
+                                    <div class="key" data-code="KeyC">C</div>
+                                    <div class="key" data-code="KeyV">V</div>
+                                    <div class="key" data-code="KeyB">B</div>
+                                    <div class="key" data-code="KeyN">N</div>
+                                    <div class="key" data-code="KeyM">M</div>
+                                </div>
+                                <div class="kb-row">
+                                    <div class="key wide-2" data-code="ControlLeft">Ctrl</div>
+                                    <div class="key space" data-code="Space">Space</div>
+                                    <div class="key wide-2" data-code="AltLeft">Alt</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mouse-panel">
+                            <div class="device-label">Mouse Test</div>
+                            <div class="mouse-viz">
+                                <div class="mouse-btns">
+                                    <div class="m-btn" id="m-left"></div>
+                                    <div class="m-btn" id="m-right"></div>
+                                </div>
+                                <div class="mouse-wheel" id="m-wheel"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide-2-col-2">
+                        <h2 class="distro-title" style="font-size: 1.5rem; margin-bottom: 5px; text-align: left;">Input & Layout</h2>
+                        <div class="lang-pair-container">
+                            <div class="lang-header-row">
+                                <span class="lang-header-label">Primary</span>
+                            </div>
+                            <div class="lang-search-box">
+                                <input type="text" id="lang-input-2" placeholder="Search...">
+                            </div>
+                            <div class="lang-list-container">
+                                <ul class="lang-list" id="lang-list-2"></ul>
+                            </div>
+                        </div>
+                        <div class="shortcut-bar">
+                            <div class="shortcut-key">Shift</div>
+                            <div class="shortcut-plus">+</div>
+                            <div class="shortcut-key">Alt</div>
+                        </div>
+                        <div class="lang-pair-container">
+                            <div class="lang-header-row">
+                                <span class="lang-header-label">Secondary</span>
+                            </div>
+                            <div class="lang-search-box">
+                                <input type="text" id="lang-input-3" placeholder="Search...">
+                            </div>
+                            <div class="lang-list-container">
+                                <ul class="lang-list" id="lang-list-3"></ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <img src="https://picsum.photos/seed/linuxlogo/800/800" alt="OS Logo" class="big-logo pop-right">
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide" id="slide-3">
+                <div class="theme-grid">
+                    <div class="slide-3-col-1">
+                        <img id="theme-large-logo" src="https://picsum.photos/seed/linuxlogo/800/800" alt="OS Logo" class="big-logo pop-left">
+                    </div>
+                    <div class="slide-3-col-2">
+                        <label class="lang-header-label">Select System Theme:</label>
+                        <div class="lang-search-box">
+                            <input type="text" id="theme-input" placeholder="Filter themes...">
+                        </div>
+                        <div class="lang-list-container">
+                            <ul class="lang-list" id="theme-list"></ul>
+                        </div>
+                    </div>
+                    <div class="slide-3-col-3">
+                        <div class="bento-gallery" id="bento-gallery">
+                            <div class="bento-box selectors-box">
+                                <span class="bento-label">Selectors</span>
+                                <div class="inner-row selectors-inner">
+                                    <label class="selector-item"><input type="checkbox" checked></label>
+                                    <label class="selector-item"><input type="radio" name="r1" checked></label>
+                                </div>
+                                <div class="inner-row font-inner">
+                                    <div class="font-num">12:00</div>
+                                    <div class="font-title">Theme Title</div>
+                                    <div class="font-sub">Subtitle Text</div>
+                                </div>
+                            </div>
+                            <div class="bento-box buttons-box">
+                                <span class="bento-label">Buttons</span>
+                                <div class="btn-row">
+                                    <button class="b-btn primary btn-rect-w"><i class="mdi mdi-cog-outline"></i>Settings</button>
+                                </div>
+                                <div class="btn-row">
+                                    <button class="b-btn outline btn-rect-w">Text</button>
+                                </div>
+                                <div class="btn-row space-between">
+                                    <label class="b-switch"><input type="checkbox" checked><span class="b-slider"></span></label>
+                                    <button class="btn-square-modern" title="Toggle View"><i class="mdi mdi-eye"></i></button>
+                                    <button class="btn-square-modern disabled" title="Disabled View" disabled><i class="mdi mdi-eye-off-outline"></i></button>
+                                </div>
+                            </div>
+                            <div class="bento-box bars-box">
+                                <span class="bento-label">Bars</span>
+                                <div class="b-radial"><div class="b-radial-inner">75%</div></div>
+                                <input type="range" class="b-slider-input">
+                                <div class="b-progress-bar"><div class="b-progress-fill"></div></div>
+                            </div>
+                            <div class="bento-box states-box">
+                                <span class="bento-label">States</span>
+                                <div class="state-badge-row badge-err"><i class="mdi mdi-alert-circle-outline"></i>Err</div>
+                                <div class="state-badge-row badge-wrn"><i class="mdi mdi-alert-outline"></i>Wrn</div>
+                                <div class="state-badge-row badge-suc"><i class="mdi mdi-check-circle-outline"></i>Ok</div>
+                                <div class="state-badge-row badge-inf"><i class="mdi mdi-information-outline"></i>Info</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide" id="slide-4">
+                <div class="partition-grid">
+                    <div class="partition-wrapper">
+                        <button class="fab-modify" id="btn-modify-parts" title="Toggle Modify Mode"><i class="mdi mdi-pencil"></i></button>
+                        <div class="partition-header">
+                            <div>
+                                <h2 class="partition-title-large">Device Mapping</h2>
+                                <span class="partition-subtitle-large" id="total-disk-size">Total: 512 GB NVMe</span>
+                            </div>
+                        </div>
+                        <div class="treemap-container" id="treemap-root"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-bar">
+            <button class="nav-btn" id="prev-btn" aria-label="Previous Step"><i class="mdi mdi-chevron-left"></i></button>
+            <div class="steps-container" id="steps-indicator">
+                <div class="step-dot active" data-step="0"></div>
+                <div class="step-dot" data-step="1"></div>
+                <div class="step-dot" data-step="2"></div>
+                <div class="step-dot" data-step="3"></div>
+            </div>
+            <button class="nav-btn" id="next-btn" aria-label="Next Step"><i class="mdi mdi-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="install-modal">
+        <div class="modal-content">
+            <div class="modal-icon"><i class="mdi mdi-check-circle"></i></div>
+            <h2 class="modal-title">Ready to Install</h2>
+            <p class="modal-text">LinuxOS is ready to be installed on your system. This will erase all data on target disk.</p>
+            <button class="modal-btn" id="confirm-install">Install Now</button>
+        </div>
+    </div>
+
+    <script src="slides/language.js"></script>
+    <script src="slides/theme.js"></script>
+    <script src="slides/input.js"></script>
+    <script src="slides/mapping.js"></script>
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.step-dot');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const modal = document.getElementById('install-modal');
+        const confirmInstallBtn = document.getElementById('confirm-install');
+
+        let currentStep = 0;
+
+        function updateUI() {
+            slides.forEach((slide, index) => {
+                if(index === currentStep) { slide.classList.add('active'); }
+                else { slide.classList.remove('active'); }
+            });
+            dots.forEach((dot, index) => {
+                if(index === currentStep) { dot.classList.add('active'); }
+                else { dot.classList.remove('active'); }
+            });
+            prevBtn.disabled = (currentStep === 0);
+            if(currentStep === slides.length - 1) { nextBtn.innerHTML = '<i class="mdi mdi-check"></i>'; }
+            else { nextBtn.innerHTML = '<i class="mdi mdi-chevron-right"></i>'; }
+        }
+
+        prevBtn.addEventListener('click', () => { if (currentStep > 0) { currentStep--; updateUI(); }});
+        nextBtn.addEventListener('click', () => {
+            if (currentStep < slides.length - 1) { currentStep++; updateUI(); }
+            else { modal.classList.add('show'); }
+        });
+        dots.forEach((dot, index) => { dot.addEventListener('click', () => { currentStep = index; updateUI(); }); });
+        confirmInstallBtn.addEventListener('click', () => { modal.classList.remove('show'); console.log("Installation confirmed."); });
+        modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('show'); });
+
+        updateUI();
+    </script>
+</body>
+</html>
